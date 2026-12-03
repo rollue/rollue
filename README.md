@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm Mike.
 
-<!--
-**rollue/rollue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a founder and hands-on software engineer with a background in medicine.
 
-Here are some ideas to get you started:
+Previously, I founded and sold two startups and spent 2.5 years leading mobile engineering at a Paradigm-backed blockchain company, building products across the entire stack — from frontend and backend to cloud infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently exploring
+
+- AI agents & agentic engineering
+- AI-native products and workflow automation
+- Applied AI in healthcare
+- Building at the intersection of AI and crypto
+
+### Tech stack
+
+TypeScript · Python · React · Node.js · NestJS · PostgreSQL · AWS · Terraform · Docker
+
+### Beyond engineering
+
+Licensed physician with experience in clinical practice and regulatory science.
+
+---
+
+Based in Seoul, South Korea. Building globally.
